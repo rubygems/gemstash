@@ -16,7 +16,7 @@ workflows:
     '.github/workflows/push_gem.yml':
         - 'actions/checkout@v7.0.1'
         - 'ruby/setup-ruby@v1.343.0'
-        - 'rubygems/release-gem@v1.4.2'
+        - 'rubygems/release-gem@v1.5.0'
         - 'step-security/harden-runner@v2.23.0'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -34,18 +34,18 @@ dependencies:
         commit: 'sha1-be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18'
         owner_id: 210414
         repo_id: 231208785
-    'rubygems/configure-rubygems-credentials@dc5a8d8553e6ee01fc26761a49e99e733d17954a':
-        ref: 'v2.1.0'
-        commit: 'sha1-dc5a8d8553e6ee01fc26761a49e99e733d17954a'
+    'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f':
+        ref: 'v2.2.0'
+        commit: 'sha1-c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f'
         owner_id: 208761
         repo_id: 631633510
-    'rubygems/release-gem@v1.4.2':
-        ref: 'v1.4.2'
-        commit: 'sha1-5c53f5308233b7c0f47411f0471b3faae6fa57b2'
+    'rubygems/release-gem@v1.5.0':
+        ref: 'v1.5.0'
+        commit: 'sha1-2654a0fe0dc39725c07fe84d7fe863a084f2424e'
         owner_id: 208761
         repo_id: 731435765
         uses:
-            - 'rubygems/configure-rubygems-credentials@dc5a8d8553e6ee01fc26761a49e99e733d17954a'
+            - 'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f'
     'step-security/harden-runner@v2.23.0':
         ref: 'v2.23.0'
         commit: 'sha1-aebdcf6156ab6691adf63218240e476564a1ed4c'
