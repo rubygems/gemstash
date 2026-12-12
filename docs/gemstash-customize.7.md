@@ -167,7 +167,7 @@ configuration key.
 ```
 
 More details on [protected_fetch are
-here](docs/gemstash-private-gems.7.md#protected-fetching).
+here](./gemstash-private-gems.7.md#protected-fetching).
 
 ## Fetch Timeout
 

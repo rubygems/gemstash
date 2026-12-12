@@ -43,7 +43,7 @@ files, and the database (when using SQLite). If the default is being
 used, the directory will be created if it does not exist. Any other
 directory needs to be created ahead of time and be writable to the
 Gemstash server process. Specifying the `:base_path` via
-[`gemstash setup`](docs/gemstash-setup.1.md) will create the directory for
+[`gemstash setup`](./gemstash-setup.1.md) will create the directory for
 you.
 
 ## Default value
@@ -387,7 +387,7 @@ Positive integer, or `nil` to disable the body cap (not recommended)
 `:log_file`
 
 Indicates the name of the file to use for logging. The file will be
-placed in the [base path](docs/gemstash-configuration.5.md#base-path).
+placed in the [base path](./gemstash-configuration.5.md#base-path).
 
 ## Default value
 
