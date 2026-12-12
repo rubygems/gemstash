@@ -13,7 +13,7 @@ Gemstash outputs its log directly to standard out:
 
     $ gemstash start
 
-You can also [check the status](docs/gemstash-status.1.md) of the server:
+You can also [check the status](./gemstash-status.1.md) of the server:
 
     $ gemstash status
 

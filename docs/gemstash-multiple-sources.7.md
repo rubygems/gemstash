@@ -153,5 +153,5 @@ Gemstash configuration so Bundler requests for them continue working:
 Gemstash will then only fetch from, or redirect to, the default source
 and the listed gem sources. Requests for any other gem source are
 refused. See the [`:allowed_upstreams` configuration
-key](docs/gemstash-configuration.5.md#allowed-upstreams) for how gem
+key](./gemstash-configuration.5.md#allowed-upstreams) for how gem
 sources are compared.
