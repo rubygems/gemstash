@@ -5,17 +5,17 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/copilot-code-review.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.347.0'
+        - 'ruby/setup-ruby@v1.349.0'
     '.github/workflows/gemstash-ci.yml':
         - 'actions/checkout@v7.0.1'
         - 're-actors/alls-green@v1.3.0'
-        - 'ruby/setup-ruby@v1.347.0'
+        - 'ruby/setup-ruby@v1.349.0'
     '.github/workflows/lint.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.347.0'
+        - 'ruby/setup-ruby@v1.349.0'
     '.github/workflows/push_gem.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.347.0'
+        - 'ruby/setup-ruby@v1.349.0'
         - 'rubygems/release-gem@v1.5.0'
         - 'step-security/harden-runner@v2.24.0'
 dependencies:
@@ -29,9 +29,9 @@ dependencies:
         commit: 'sha1-b5b5b37504aa4183270bd3d855c52a67f212be35'
         owner_id: 46427759
         repo_id: 434447646
-    'ruby/setup-ruby@v1.347.0':
-        ref: 'v1.347.0'
-        commit: 'sha1-dded702b094698505298fa97dd589e6cd7f0db38'
+    'ruby/setup-ruby@v1.349.0':
+        ref: 'v1.349.0'
+        commit: 'sha1-d04e0ade5751d863a3a446549819cebffb0a6973'
         owner_id: 210414
         repo_id: 231208785
     'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f':
